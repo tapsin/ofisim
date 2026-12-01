@@ -48,6 +48,27 @@ npm test
 npm start
 ```
 
+**Windows PowerShell alternatifi:** `npm start` veya `npm test`, `C:\nodejs\npm.ps1` yüzünden `UnauthorizedAccess` / script execution policy hatası verirse ExecutionPolicy değiştirme; `.cmd` shim’ini kullan:
+
+```powershell
+cd C:\ofisim\baslangic-ofisi
+npm.cmd test
+```
+
+```powershell
+cd C:\ofisim\baslangic-ofisi
+npm.cmd start
+```
+
+Komutu birleştirmek için `&&` kullanma. `npm` tamamen atlanabilir:
+
+```powershell
+cd C:\ofisim\baslangic-ofisi
+node giris.mjs
+```
+
+Sadece testler için `node --test`. Hiçbir komut yönetici/administrator/sudo yetkisiyle çalıştırılmamalıdır.
+
 3D ofis: **http://127.0.0.1:4800**
 
 Varsayılan `host` `127.0.0.1`; `port` `4800`. Port doluysa `ofis.ayar.json` içinde `port` değiştirilir. `npm start` kapanmaz; ayrı terminal veya arka plan kullan. Hiçbir komut yönetici/administrator/sudo yetkisiyle çalıştırılmamalıdır.
